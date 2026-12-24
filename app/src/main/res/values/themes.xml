@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 画面の見た目は Compose 側（MainActivity）で設定します。ここは起動時の土台だけです。 -->
+    <style name="Theme.SecureSettingsNavi" parent="android:Theme.Material.NoActionBar" />
+</resources>
