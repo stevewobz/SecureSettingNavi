@@ -15,6 +15,32 @@ SHA-256: `da47f989059a6f0c5583da3bd9bf9bd251fc5dc227551dd143a00d90559cb18c`
 - Android 13（API 33）以降
 - GrapheneOS を推奨します。Android のバージョンや端末によって、開ける設定画面や表示項目は異なります。
 
+## スクリーンショット
+
+### アプリ別の権限・通知・ユーザー補助など
+
+![アプリ別の権限・通知・ユーザー補助など](screenshots/app-permissions-accessibility.jpg)
+
+### プライバシー設定
+
+![プライバシー設定](screenshots/privacy-settings.jpg)
+
+### 通信・ネットワーク設定
+
+![通信・ネットワーク設定](screenshots/network-settings.jpg)
+
+### ロック画面・PIN
+
+![ロック画面・PIN](screenshots/lock-screen-pin.jpeg)
+
+### Exploit protection
+
+![Exploit protection](screenshots/exploit-protection.jpeg)
+
+### システム設定
+
+![システム設定](screenshots/system-settings.jpeg)
+
 ## ビルド
 
 Android Studio でこのプロジェクトを開くか、プロジェクトのルートで次を実行してください。
